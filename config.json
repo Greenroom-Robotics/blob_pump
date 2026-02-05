@@ -1,0 +1,11 @@
+{
+  "projects": [
+    {
+      "container": "insert_blob_container_name",
+      "sas_url": "insert_SAS_URL",
+      "destination": "/home/gr/data/temp/p26-xxxx",
+      "date_filter": true,
+      "date_ignore_list": []
+    }
+  ]
+}
